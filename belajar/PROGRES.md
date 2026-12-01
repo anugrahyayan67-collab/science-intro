@@ -6,6 +6,7 @@ Entri terbaru di atas. Format: tanggal · topik · sudah paham · masih lemah ·
 - Diberikan: superposisi (resep besar–arah–jumlah), titik nol 4/x² = 1/(0,3−x)², peta rumus (satu peta besar → 16 peta per target + rumus jadi + filter diketahui), arti muatan/coulomb/medan/volt lewat padanan gravitasi, rasa satuan (1 N ≈ apel 100 g), q = ne, F = neE, awalan satuan.
 - Sudah paham: analogi uang untuk q = ne ("tercerahkan banget") → **analogi sehari-hari sangat efektif untuk Yayan**, pakai terus.
 - Masih lemah: awalan satuan (mikro, nano), arti simbol & satuan; belum menjawab soal cek superposisi (+1/+1/−1 µC) dan soal elektron di E = 5000 N/C.
+- Titik E = 0: paham setelah analogi **tarik tambang** (orang kuat/lemah, dekat yang lemah) + dua langkah (daerah → samakan, akarkan). Penjelasan ChatGPT sebelumnya tidak masuk.
 - Bahan: artefak "Listrik Versi Gravitasi", "Peta Rumus per Target" (+PDF), repo Fisika_Listrik_Magnet `naskah/`.
 - Berikutnya: periksa dua soal cek itu → lanjut potensial & kapasitor dengan gaya analogi yang sama; Kimia Kuantum belum disentuh (UAS minggu depan).
 
